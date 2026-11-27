@@ -45,7 +45,7 @@ I am interested in applying analytical tools and technology to solve accounting 
 
 **Bachelor of Business Administration (BBA)**  
 Major: Accounting and Governance
-**CGPA: 3.55/4.00 
+**CGPA: 3.55/4.00** 
 East West University, Bangladesh
 
 **Higher Secondary Certificate (HSC)**
